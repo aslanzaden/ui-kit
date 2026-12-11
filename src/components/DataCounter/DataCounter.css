@@ -30,29 +30,29 @@
 }
 
 /* ── Badge ─────────────────────────────────────────────── */
-.badge {
+.head__data-counter .badge {
   font-size: var(--font-size-sm, 0.75rem);
   font-weight: 600;
   padding: 0.125rem 0.625rem;
   border-radius: 9999px;
 }
 
-.badge.error {
+.head__data-counter .badge.error {
   background: var(--destructive, #ef4444);
   color: var(--background, #fff);
 }
 
-.badge.warn {
+.head__data-counter .badge.warn {
   background: var(--warn, #f59e0b);
   color: var(--background, #fff);
 }
 
-.badge.success {
+.head__data-counter .badge.success {
   background: var(--success, #22c55e);
   color: var(--background, #fff);
 }
 
-.badge.info {
+.head__data-counter .badge.info {
   background: var(--info, #3b82f6);
   color: var(--background, #fff);
 }

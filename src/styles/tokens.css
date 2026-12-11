@@ -1,0 +1,25 @@
+/*
+ * Default colours. :where() has no specificity, so any app can override a
+ * colour with a plain `:root { --primary: … }`, whatever the import order.
+ */
+:where(:root) {
+  --primary: #0b3994;
+  --primary-foreground: #fafafa;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #18181b;
+  --background: #ffffff;
+  --foreground: #18181b;
+  --border: #e4e4e7;
+  --accent: #f4f4f5;
+  --accent-foreground: #18181b;
+  --destructive: #dc2626;
+  --destructive-foreground: #fef2f2;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  --input: #e4e4e7;
+  --ring: #18181b;
+  --sidebar-ring: #a1a1aa;
+  --success: #2a9d90;
+  --success-foreground: #eff7ef;
+  --warn: #f4a462;
+}

@@ -2,6 +2,7 @@ import { type CSSProperties, type MouseEvent, type ReactNode } from 'react';
 import { Icon } from '../Icon/Icon';
 import type { IconsTypes } from '../../constants/icons';
 import type { TypeColorKeys } from '../../constants/colors';
+import './Button.css';
 
 export type ButtonMode =
   | 'main'
